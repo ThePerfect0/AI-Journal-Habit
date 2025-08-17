@@ -1,0 +1,9 @@
+Flask
+Flask-CORS
+SQLAlchemy
+Flask-SQLAlchemy
+python-dotenv
+Werkzeug
+PyJWT
+passlib
+requests
